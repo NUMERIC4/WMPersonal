@@ -2,6 +2,15 @@
 
 Personal Warframe market analysis dashboard. It runs locally with a React/Vite frontend, an Express backend, and SQLite storage.
 
+## Detailed Project Report / Ayrıntılı Proje Raporu
+
+For a more detailed Turkish report covering architecture, features, core functions, valuation formulas, API routes, configuration, verified tests, limitations, and a proposed roadmap:
+
+- [Proje ve çalışma prensipleri raporu (Markdown)](docs/proje-raporu.md)
+- [Tarayıcıda okunabilir ve yazdırılabilir rapor (HTML)](docs/proje-raporu.html)
+
+The report describes the current implementation and distinguishes existing features from proposed work.
+
 ## Major Modules
 
 - **Market**: item lookup, legacy `/top` snapshots, stored full-order analysis, current market valuation, recent sales, and confidence.
